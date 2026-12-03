@@ -2,9 +2,9 @@
 
  SY BSc Biotechnology student at Pillai College, New Panvel.
 
- **Currently building:** Biotech Research Digest Agent — a Python tool that fetches new research papers from PubMed daily, simplifies them with AI, and delivers a digest for students and teachers on Telegram.
+ **Currently building:** Biotech Research Digest Agent, a Python tool that fetches new research papers from PubMed daily, simplifies them with AI, and delivers a digest for students and teachers on Telegram.
 
- **Learning:** Python and automation, alongside my core subjects — Cell Biology, Biochemistry and Molecular Biology.
+ **Learning:** Python and automation, alongside my core subjects, Cell Biology, Biochemistry and Molecular Biology.
 
  **Interests beyond biotech:** tech, AI tools, and building small useful things.
 
