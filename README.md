@@ -1,4 +1,4 @@
-![Profile banner](github-banner-v1.png)
+![Profile banner](github-banner-v5.png)
 
 # Hi, I'm Rohan
 
