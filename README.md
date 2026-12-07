@@ -8,7 +8,7 @@ SY BSc Biotechnology student at Pillai College, New Panvel.
 
 The video below shows how the Biotech Research Digest Agent works.
 
-https://github.com/user-attachments/assets/a0282ef5-383e-48c9-a9d2-5a58d7a08505
+https://github.com/user-attachments/assets/493cc950-3360-4021-940d-092d8128457f
 
 **Learning:** Python and automation, alongside my core subjects, Cell Biology, Biochemistry and Molecular Biology.
 
