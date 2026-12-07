@@ -1,11 +1,13 @@
-# Hi, I'm Rohan 
+![Profile banner](github-banner-v1.png)
 
- SY BSc Biotechnology student at Pillai College, New Panvel.
+# Hi, I'm Rohan
 
- **Currently building:** Biotech Research Digest Agent, a Python tool that fetches new research papers from PubMed daily, simplifies them with AI, and delivers a digest for students and teachers on Telegram.
+SY BSc Biotechnology student at Pillai College, New Panvel.
 
- **Learning:** Python and automation, alongside my core subjects, Cell Biology, Biochemistry and Molecular Biology.
+**Currently building:** Biotech Research Digest Agent, a Python tool that fetches new research papers from PubMed daily, simplifies them with AI, and delivers a digest for students and teachers on Telegram.
 
- **Interests beyond biotech:** tech, AI tools, and building small useful things.
+**Learning:** Python and automation, alongside my core subjects, Cell Biology, Biochemistry and Molecular Biology.
 
- **Reach me:** rohanphalakework@gmail.com
+**Interests beyond biotech:** tech, AI tools, and building small useful things.
+
+**Reach me:** rohanphalakework@gmail.com
