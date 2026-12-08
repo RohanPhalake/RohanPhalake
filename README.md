@@ -4,7 +4,7 @@
 
 SY BSc Biotechnology student at Pillai College, New Panvel.
 
-**Built and running:** Biotech Research Digest Agent, a Python tool that fetches new research papers from PubMed daily, simplifies them with AI, and delivers a digest for students and teachers on Telegram. I am still improving it. Students and teachers from my college have joined the channel, which now h31 30 subscribers.
+**Built and running:** Biotech Research Digest Agent, a Python tool that fetches new research papers from PubMed daily, simplifies them with AI, and delivers a digest for students and teachers on Telegram. I am still improving it. Students and teachers from my college have joined the channel, which now has 31 subscribers.
 
 The video below shows how the Biotech Research Digest Agent works.
 
