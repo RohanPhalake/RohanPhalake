@@ -20,5 +20,6 @@ https://github.com/user-attachments/assets/493cc950-3360-4021-940d-092d8128457f
 | --- | --- | --- |
 | [SCAI-BIO/syndat](https://github.com/SCAI-BIO/syndat) | [PR 169](https://github.com/SCAI-BIO/syndat/pull/169) · Fix Jensen-Shannon distance histogram bins | 9 Dec 2026 |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) | [PR 1138](https://github.com/BrianPugh/cyclopts/pull/1138) · Preserve Parameter metadata on NamedTuple fields | 10 Dec 2026 |
+| [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) | [PR 1158](https://github.com/BrianPugh/cyclopts/pull/1158) · Register bash completion with -o filenames so path segments keep completing | 17 Dec 2026 |
 
 **Reach me:** rohanphalakework@gmail.com
