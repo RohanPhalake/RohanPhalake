@@ -22,5 +22,6 @@ https://github.com/user-attachments/assets/493cc950-3360-4021-940d-092d8128457f
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) | [PR 1138](https://github.com/BrianPugh/cyclopts/pull/1138) · Preserve Parameter metadata on NamedTuple fields | 10 Dec 2026 |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) | [PR 1158](https://github.com/BrianPugh/cyclopts/pull/1158) · Register bash completion with -o filenames so path segments keep completing | 17 Dec 2026 |
 | [scipy/scipy](https://github.com/scipy/scipy) | [PR 27339](https://github.com/scipy/scipy/pull/27339) · Round up numpy float wlen in peak finding | 22 Dec 2026 |
+| [stylelint-scss/stylelint-scss](https://github.com/stylelint-scss/stylelint-scss) | [PR 1425](https://github.com/stylelint-scss/stylelint-scss/pull/1425) · Fix `operator-no-unspaced` false positives and negatives when a string contains a brace | 26 Dec 2026 |
 
 **Reach me:** rohanphalakework@gmail.com
